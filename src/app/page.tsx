@@ -1,3 +1,9 @@
+import { SortingVisualizer } from '@/components/sort-view/sorting-visualizer';
+
 export default function Home() {
-  return <></>;
+  return (
+    <main>
+      <SortingVisualizer />
+    </main>
+  );
 }
